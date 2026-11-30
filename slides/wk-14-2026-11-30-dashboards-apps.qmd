@@ -22,6 +22,9 @@ use_virtualenv("myenv", required = TRUE)
 
 - Work sessions Wednesday & Friday
 - Next week: Student presentations
+  - [Monday](https://psu-psychology.github.io/psych-490-data-viz-2026-fall/supplemental/presentation-schedule.html#tbl-mon-dec-07)
+  - [Wednesday](https://psu-psychology.github.io/psych-490-data-viz-2026-fall/supplemental/presentation-schedule.html#tbl-wed-dec-09)
+  - [Friday](https://psu-psychology.github.io/psych-490-data-viz-2026-fall/supplemental/presentation-schedule.html#tbl-fri-dec-11)
 
 ## Today
 
@@ -143,6 +146,18 @@ leaflet() %>%
 - User interface (UI), user experience (UX), @Kohler2024-ig
 - How best to tell your (polished, nearly complete) data 'story'
 :::
+
+---
+
+:::: {.columns}
+::: {.column width=50%}
+![@WickhamUnknown-fw](https://mastering-shiny.org/cover.png){width="65%"}
+:::
+::: {.column width=50%}
+![Hadley Wickham](https://hadley.nz/hadley.jpg)
+:::
+::::
+
 
 ## Next time
 
