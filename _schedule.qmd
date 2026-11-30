@@ -362,7 +362,7 @@
 
 - Explore:
   - @Kohler2024-ig
-- [Slides](404.qmd)
+- [Slides](slides/wk-14-2026-11-30-dashboards-apps.qmd)
 
 ### Wed, Dec 02 {-}
 

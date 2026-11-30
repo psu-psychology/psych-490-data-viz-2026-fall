@@ -1,0 +1,151 @@
+---
+title: "Widgets, & dashboards, & apps...oh my!"
+format: revealjs
+---
+
+```{r}
+#| label: setup
+#| echo: false
+library(reticulate)
+use_virtualenv("myenv", required = TRUE)
+```
+
+# Preliminaries
+
+---
+
+## {.scrollable}
+
+![<https://xkcd.com/2048/>](https://imgs.xkcd.com/comics/curve_fitting.png){#fig-xkcd-2048 width="65%"}
+
+## Announcements
+
+- Work sessions Wednesday & Friday
+- Next week: Student presentations
+
+## Today
+
+- Widgets, dashboards, & apps
+
+# Widgets, dashboards, & apps
+
+## Psychological considerations
+
+- Perception vs. exploration
+- Fixed vs. variable "data stories" 
+- Static patterns vs. change
+- Engagement
+
+## Perception/Action Cycle
+
+:::: {.columns}
+::: {.column width=50%}
+- Ecological psychology
+- Action informs perception
+- Perception guides action
+- Affordances
+- Influential in UI/UX
+:::
+::: {.column width=50%}
+![James J. Gibson](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*YZ7_zEarBT2gHOYGPbyN9Q.png)
+:::
+::::
+
+## Widgets with plotly
+
+```{python}
+#| label: fig-plotly-demo
+#| echo: true
+#| code-fold: false
+#| output-location: slide
+#| fig-cap: "An interactive widget in Python using the [Plotly](https://plotly.com) library."
+
+# https://quarto.org/docs/interactive/widgets/jupyter.html
+
+import plotly.express as px
+import plotly.io as pio
+df = px.data.iris()
+fig = px.scatter(df, x="sepal_width", y="sepal_length", 
+                 color="species", 
+                 marginal_y="violin", marginal_x="box", 
+                 trendline="ols", template="simple_white")
+fig.show()
+```
+
+## Maps with `Leafletjs`
+
+```{r}
+#| echo: fenced
+#| label: leaflet-r
+#| code-fold: false
+#| output-location: slide
+
+library(leaflet)
+leaflet() %>%
+  addTiles() %>%  # Add default OpenStreetMap map tiles
+  addMarkers(lng=-77.868785, lat=40.798608, popup="Middle of nowhere")
+```
+
+## [Leafletjs](https://leafletjs.com)
+
+:::: {.columns}
+::: {.column width=50%}
+![https://leafletjs.com](../include/img/leaflet-about.png)
+:::
+::: {.column width=50%}
+![https://leafletjs.com](../include/img/leaflet.png)
+:::
+::::
+
+## Aside on JS
+
+:::: {.columns}
+::: {.column width=50%}
+- JS == JavaScript, JS != Java
+:::
+::: {.column width=50%}
+![<https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript>](../include/img/what-is-javascript.png){width="65%"}
+:::
+::::
+
+## Dashboards
+
+- <https://quarto.org/docs/gallery/#dashboards>
+- Gapminder: <https://jjallaire.github.io/gapminder-dashboard/>
+- NFL injuries: <https://jjallaire.github.io/nfl-injuries-dashboard/>
+- Weather forecast: <https://cscheid.github.io/quarto-dashboard-ojs-examples/weather.html>
+
+## More dashboards
+
+- [The Wealth & Health of Nations @UnknownUnknown-zi](https://observablehq.com/@mbostock/the-wealth-health-of-nations), 
+- [Scatterplot tour](https://observablehq.com/@d3/scatterplot-tour)
+- [Walmart's growth](https://observablehq.com/@d3/walmarts-growth)
+
+## Posit.co's [Shiny](https://shiny.posit.co)
+
+- <https://shiny.posit.co/r/gallery/>
+- Movie explorer: <https://shiny.posit.co/r/gallery/interactive-visualizations/movie-explorer/>
+- Health expenditures vs. life expectancy: <https://shiny.posit.co/r/gallery/interactive-visualizations/google-charts/>
+
+## Gilmore's Shiny app
+
+- <https://rick-o-gilmore-apes.share.connect.posit.cloud>
+
+## Lessons learned
+
+- Interactive apps afford experiments
+  - [How sample size, power, and effect sizes  relate](https://psu-psychology.github.io/psych-490-reproducibility-2024-fall/exercises/ex06-apes.html)
+  
+## To app or not to app
+
+::: {.incremental}
+- Harder to make than sequential data visualizations
+- User interface (UI), user experience (UX), @Kohler2024-ig
+- How best to tell your (polished, nearly complete) data 'story'
+:::
+
+## Next time
+
+- Work session: Final projects
+
+{{< include _about_refs.qmd >}}

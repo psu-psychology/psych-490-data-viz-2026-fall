@@ -94,6 +94,8 @@ website:
         href: slides/wk-12-2026-11-13-work-session.qmd
       - text: "Wk 13 • Mon Nov 16"
         href: slides/wk-13-2026-11-16-simulate-synthesize.qmd
+      - text: "Wk 14 • Mon Nov 30"
+        href: slides/wk-14-2026-11-30-dashboards-apps.qmd
     - section: Exercises
       contents:
         - exercises/ex-01-figs-in-psych-sci.qmd

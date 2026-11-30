@@ -10589,7 +10589,7 @@
     "href": "supplemental/presentation-schedule.html",
     "title": "Presentation schedule",
     "section": "",
-    "text": "Tentative schedule as of 2026-11-17 18:10:55.348788.",
+    "text": "Tentative schedule as of 2026-11-20 15:01:52.794013.",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10611,7 +10611,7 @@
     "href": "supplemental/presentation-schedule.html#download-data",
     "title": "Presentation schedule",
     "section": "Download data",
-    "text": "Download data\n\n\nCode\ngoogledrive::drive_auth(email = \"rick.o.gilmore@gmail.com\")\n\n\n\n\nCode\nif (!dir.exists('csv')) {\n  dir.create('csv')\n}\n\ncsv_fn &lt;- \"csv/psych-490-2026-fall-presentations.csv\"\n\ngoogledrive::drive_download(\n  file = 'PSYCH 490.001 Fall 2026 Project Info (Responses)',\n  path = csv_fn,\n  type = 'csv',\n  overwrite = TRUE\n  \n)\n\n\nFile downloaded:\n\n\n• 'PSYCH 490.001 Fall 2026 Project Info (Responses)'\n  &lt;id: 1Y1ic2ofoJlwAP0rzSHGKZSeOake8g_wmMELsTDvMOWA&gt;\n\n\nSaved locally as:\n\n\n• 'csv/psych-490-2026-fall-presentations.csv'\n\n\n\n\nCode\nif (file.exists(csv_fn)) {\n  presentations_df &lt;- readr::read_csv(csv_fn, show_col_types = FALSE)\n} else {\n  message(\"File not found: \", csv_fn)\n  presentations_df &lt;- NULL\n}",
+    "text": "Download data\n\n\nCode\ngoogledrive::drive_auth(email = \"rick.o.gilmore@gmail.com\")\n\n\n\n\nCode\nif (!dir.exists('csv')) {\n  dir.create('csv')\n}\n\ncsv_fn &lt;- \"csv/psych-490-2026-fall-presentations.csv\"\n\ngoogledrive::drive_download(\n  file = 'PSYCH 490.001 Fall 2026 Project Info (Responses)',\n  path = csv_fn,\n  type = 'csv',\n  overwrite = TRUE\n  \n)\n\n\nAuto-refreshing stale OAuth token.\n\n\nFile downloaded:\n\n\n• 'PSYCH 490.001 Fall 2026 Project Info (Responses)'\n  &lt;id: 1Y1ic2ofoJlwAP0rzSHGKZSeOake8g_wmMELsTDvMOWA&gt;\n\n\nSaved locally as:\n\n\n• 'csv/psych-490-2026-fall-presentations.csv'\n\n\n\n\nCode\nif (file.exists(csv_fn)) {\n  presentations_df &lt;- readr::read_csv(csv_fn, show_col_types = FALSE)\n} else {\n  message(\"File not found: \", csv_fn)\n  presentations_df &lt;- NULL\n}",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10633,7 +10633,7 @@
     "href": "supplemental/presentation-schedule.html#show-all-presenters",
     "title": "Presentation schedule",
     "section": "Show all presenters",
-    "text": "Show all presenters\n\nPresenters\n\n\nCode\npresentations_df |&gt;\n  dplyr::filter(!stringr::str_detect(Preferred_date, \"Not presenting\")) |&gt;\n  dplyr::arrange(Timestamp) |&gt;\n  dplyr::select(Timestamp, Authors, Preferred_date) |&gt;\n  kableExtra::kable(format = 'html')\n\n\n\n\n\nTimestamp\nAuthors\nPreferred_date\n\n\n\n\n2026-11-06 15:50:57\nNatalie Fabian\nNo preference\n\n\n2026-11-06 15:51:40\nGeorge Stevens\nMon Dec 07\n\n\n2026-11-06 15:52:00\nIshita Gupta\nWed Dec 09\n\n\n2026-11-09 15:36:26\nGaniya Gupta\nFri Dec 11\n\n\n2026-11-13 15:51:13\nCallie Milionis\nNo preference\n\n\n2026-11-13 16:22:52\nGabrielle Courtright\nWed Dec 09\n\n\n\n\n\n\n\nNot presenting\n\n\nCode\npresentations_df |&gt;\n  dplyr::filter(stringr::str_detect(Preferred_date, \"Not presenting\")) |&gt;\n  dplyr::arrange(Timestamp) |&gt;\n  dplyr::select(Timestamp, Authors) |&gt;\n  kableExtra::kable(format = 'html')\n\n\n\n\n\nTimestamp\nAuthors\n\n\n\n\n2026-11-06 16:14:50\nMaria Leana, Elaina Steinberg, Olivia Gangi\n\n\n2026-11-13 15:40:47\nDaniel Rodriguez\n\n\n2026-11-13 15:47:43\nMinjoo Kim",
+    "text": "Show all presenters\n\nPresenters\n\n\nCode\npresentations_df |&gt;\n  dplyr::filter(!stringr::str_detect(Preferred_date, \"Not presenting\")) |&gt;\n  dplyr::arrange(Timestamp) |&gt;\n  dplyr::select(Timestamp, Authors, Preferred_date) |&gt;\n  kableExtra::kable(format = 'html')\n\n\n\n\n\nTimestamp\nAuthors\nPreferred_date\n\n\n\n\n2026-11-06 15:50:57\nNatalie Fabian\nNo preference\n\n\n2026-11-06 15:51:40\nGeorge Stevens\nMon Dec 07\n\n\n2026-11-06 15:52:00\nIshita Gupta\nWed Dec 09\n\n\n2026-11-09 15:36:26\nGaniya Gupta\nFri Dec 11\n\n\n2026-11-13 15:51:13\nCallie Milionis\nNo preference\n\n\n2026-11-13 16:22:52\nGabrielle Courtright\nWed Dec 09\n\n\n2026-11-18 15:42:29\nLuana Paulichi and Aiden Kacedon\nWed Dec 09\n\n\n2026-11-18 22:22:25\nElizabeth Mejia\nWed Dec 09\n\n\n\n\n\n\n\nNot presenting\n\n\nCode\npresentations_df |&gt;\n  dplyr::filter(stringr::str_detect(Preferred_date, \"Not presenting\")) |&gt;\n  dplyr::arrange(Timestamp) |&gt;\n  dplyr::select(Timestamp, Authors) |&gt;\n  kableExtra::kable(format = 'html')\n\n\n\n\n\nTimestamp\nAuthors\n\n\n\n\n2026-11-06 16:14:50\nMaria Leana, Elaina Steinberg, Olivia Gangi\n\n\n2026-11-13 15:40:47\nDaniel Rodriguez\n\n\n2026-11-13 15:47:43\nMinjoo Kim",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10666,7 +10666,7 @@
     "href": "supplemental/presentation-schedule.html#day-2-wed-dec-09",
     "title": "Presentation schedule",
     "section": "Day 2: Wed, Dec 09",
-    "text": "Day 2: Wed, Dec 09\n\n\nCode\nn_wed_09_df &lt;- dim(wed_09_df)[1]\n\n# no_pref_remaining &lt;- no_pref[no_pref$assigned == FALSE,]\n# n_tue_29_remaining &lt;- length(times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_tue_29_remaining]\n# \n# new_wed_09_df &lt;- rbind(wed_09_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_wed_09_df$Time &lt;- times\n\n# no_pref_remaining$assigned[index_to_assign] &lt;- TRUE\n\n# new_wed_09_df |&gt;\nwed_09_df |&gt;\n  dplyr::mutate(Time = times[1:n_wed_09_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 2: Presenters for December 9, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nIshita Gupta\nChanges in life expectancy across different countries from the years 1950 to 2023\nPoster (& in-class presentation)\n\n\n03:55\nGabrielle Courtright\nWhose Plate Is It Anyway?\nIn-class talk",
+    "text": "Day 2: Wed, Dec 09\n\n\nCode\nn_wed_09_df &lt;- dim(wed_09_df)[1]\n\n# no_pref_remaining &lt;- no_pref[no_pref$assigned == FALSE,]\nn_wed_09_remaining &lt;- length(times) - n_wed_09_df\nif (n_wed_09_remaining &lt;= 0) {\n  fri_11_df &lt;- rbind(fri_11_df, wed_09_df[4,])\n  wed_09_df &lt;- wed_09_df[1:length(times),]\n  n_wed_09_df &lt;- length(times)\n}\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_tue_29_remaining]\n# \n# new_wed_09_df &lt;- rbind(wed_09_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_wed_09_df$Time &lt;- times\n\n# no_pref_remaining$assigned[index_to_assign] &lt;- TRUE\n\n# new_wed_09_df |&gt;\nwed_09_df |&gt;\n  dplyr::mutate(Time = times[1:n_wed_09_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 2: Presenters for December 9, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nIshita Gupta\nChanges in life expectancy across different countries from the years 1950 to 2023\nPoster (& in-class presentation)\n\n\n03:55\nGabrielle Courtright\nWhose Plate Is It Anyway?\nIn-class talk\n\n\n04:10\nLuana Paulichi and Aiden Kacedon\nAnalyzing the Bystander Effect in Data Visualizations\nPoster (& in-class presentation)",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10677,7 +10677,7 @@
     "href": "supplemental/presentation-schedule.html#day-3-fri-dec-11",
     "title": "Presentation schedule",
     "section": "Day 3: Fri, Dec 11",
-    "text": "Day 3: Fri, Dec 11\n\n\nCode\n# no_pref_remaining &lt;- no_pref_remaining[no_pref_remaining$assigned == FALSE,]\n# \n# thu_01_times &lt;- c(\"09:05\", \"09:20\", \"09:35\", \"09:50\", \"10:05\")\n# \n# n_thu_01_remaining &lt;- length(thu_01_times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_thu_01_remaining]\n# \n# new_thu_01_df &lt;- rbind(thu_01_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_thu_01_df$Time &lt;- thu_01_times[1:dim(new_thu_01_df)[1]]\n# \n# # no_pref$assigned[index_to_assign] &lt;- TRUE\nn_fri_11_df &lt;- dim(fri_11_df)[1]\n\n# new_thu_01_df |&gt;\n  fri_11_df  |&gt;\n  dplyr::mutate(Time = times[1:n_fri_11_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 3: Presenters for Friday, December 11, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nGaniya Gupta\nMental health trends over time in India and the US\nResearch project (& write-up)",
+    "text": "Day 3: Fri, Dec 11\n\n\nCode\n# no_pref_remaining &lt;- no_pref_remaining[no_pref_remaining$assigned == FALSE,]\n# \n# thu_01_times &lt;- c(\"09:05\", \"09:20\", \"09:35\", \"09:50\", \"10:05\")\n# \n# n_thu_01_remaining &lt;- length(thu_01_times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_thu_01_remaining]\n# \n# new_thu_01_df &lt;- rbind(thu_01_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_thu_01_df$Time &lt;- thu_01_times[1:dim(new_thu_01_df)[1]]\n# \n# # no_pref$assigned[index_to_assign] &lt;- TRUE\nn_fri_11_df &lt;- dim(fri_11_df)[1]\n\n# new_thu_01_df |&gt;\nfri_11_df  |&gt;\n  dplyr::mutate(Time = times[1:n_fri_11_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 3: Presenters for Friday, December 11, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nGaniya Gupta\nMental health trends over time in India and the US\nResearch project (& write-up)\n\n\n03:55\nElizabeth Mejia\nTransforming Tables with Storytelling with Data\nIn-class talk",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10804,6 +10804,259 @@
     "crumbs": [
       "Slides",
       "Wk 13 • Mon Nov 16"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "",
+    "text": "Figure 1: https://xkcd.com/2048/\n\n\n\n\n\n\n\nWork sessions Wednesday & Friday\nNext week: Student presentations\n\n\n\n\n\nWidgets, dashboards, & apps",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#section",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#section",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "",
+    "text": "Figure 1: https://xkcd.com/2048/",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#announcements",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#announcements",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Announcements",
+    "text": "Announcements\n\nWork sessions Wednesday & Friday\nNext week: Student presentations",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#today",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#today",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Today",
+    "text": "Today\n\nWidgets, dashboards, & apps",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Widgets",
+    "text": "Widgets\n\n# https://quarto.org/docs/interactive/widgets/jupyter.html\n\nimport plotly.express as px\nimport plotly.io as pio\ndf = px.data.iris()\nfig = px.scatter(df, x=\"sepal_width\", y=\"sepal_length\", \n                 color=\"species\", \n                 marginal_y=\"violin\", marginal_x=\"box\", \n                 trendline=\"ols\", template=\"simple_white\")\nfig.show()",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#maps-with-leafletjs",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#maps-with-leafletjs",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Maps with Leafletjs",
+    "text": "Maps with Leafletjs\n\n```{r}\n#| label: leaflet-r\n#| code-fold: false\n#| output-location: slide\n\nlibrary(leaflet)\nleaflet() %&gt;%\n  addTiles() %&gt;%  # Add default OpenStreetMap map tiles\n  addMarkers(lng=-77.868785, lat=40.798608, popup=\"Middle of nowhere\")\n```",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#leafletjs",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#leafletjs",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Leafletjs",
+    "text": "Leafletjs\n\n\n\n\n\nhttps://leafletjs.com\n\n\n\n\n\n\nhttps://leafletjs.com",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#aside-on-js",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#aside-on-js",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Aside on JS",
+    "text": "Aside on JS\n\n\n\nJS == JavaScript, JS != Java\n\n\n\n\n\nhttps://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#dashboards",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#dashboards",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Dashboards",
+    "text": "Dashboards\n\nhttps://quarto.org/docs/gallery/#dashboards\nGapminder: https://jjallaire.github.io/gapminder-dashboard/\nNFL injuries: https://jjallaire.github.io/nfl-injuries-dashboard/\nWeather forecast: https://cscheid.github.io/quarto-dashboard-ojs-examples/weather.html",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#more-dashboards",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#more-dashboards",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "More dashboards",
+    "text": "More dashboards\n\nThe Wealth & Health of Nations Bostock (n.d.),\nScatterplot tour\nWalmart’s growth",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#posit.cos-shiny",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#posit.cos-shiny",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Posit.co’s Shiny",
+    "text": "Posit.co’s Shiny\n\nhttps://shiny.posit.co/r/gallery/\nMovie explorer: https://shiny.posit.co/r/gallery/interactive-visualizations/movie-explorer/\nHealth expenditures vs. life expectancy: https://shiny.posit.co/r/gallery/interactive-visualizations/google-charts/",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#gilmores-shiny-app",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#gilmores-shiny-app",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Gilmore’s Shiny app",
+    "text": "Gilmore’s Shiny app\n\nhttps://rick-o-gilmore-apes.share.connect.posit.cloud",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#to-app-or-not-to-app",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#to-app-or-not-to-app",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "To app or not to app",
+    "text": "To app or not to app\n\nHarder to make than sequential data visualizations\nUser interface (UI), user experience (UX), Kohler (2024)\nHow best to tell your (polished, nearly complete) data ‘story’",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#next-time",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#next-time",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Next time",
+    "text": "Next time\n\nWork session: Final projects",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#about",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#about",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "About",
+    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages at: https://psu-psychology.github.io/psych-490-data-viz-2026-fall",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#references",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#references",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "References",
+    "text": "References\n\n\n\n\nBostock, Mike. n.d. “The Wealth & Health of Nations / Mike Bostock.” Accessed April 10, 2025. https://observablehq.com/@mbostock/the-wealth-health-of-nations.\n\n\nKohler, Tanner. 2024. “Psychology for UX: Study Guide.” January 10. https://www.nngroup.com/articles/psychology-study-guide/.",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets-output",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets-output",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Widgets",
+    "text": "Widgets\n\n\n\n                        \n                                            \n\n\nFigure 2: An interactive widget in Python using the Plotly library.",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#maps-with-leafletjs-output",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#maps-with-leafletjs-output",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Maps with Leafletjs",
+    "text": "Maps with Leafletjs",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#psychological-considerations",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#psychological-considerations",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Psychological considerations",
+    "text": "Psychological considerations\n\nPerception vs. exploration\nFixed vs. variable “data stories”\nStatic patterns vs. change\nEngagement",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#perceptionaction-cycle",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#perceptionaction-cycle",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Perception/Action Cycle",
+    "text": "Perception/Action Cycle\n\n\n\nEcological psychology\nAction informs perception\nPerception guides action\nAffordances\nInfluential in UI/UX\n\n\n\n\n\nJames J. Gibson",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets-with-plotly",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets-with-plotly",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Widgets with plotly",
+    "text": "Widgets with plotly\n\n# https://quarto.org/docs/interactive/widgets/jupyter.html\n\nimport plotly.express as px\nimport plotly.io as pio\ndf = px.data.iris()\nfig = px.scatter(df, x=\"sepal_width\", y=\"sepal_length\", \n                 color=\"species\", \n                 marginal_y=\"violin\", marginal_x=\"box\", \n                 trendline=\"ols\", template=\"simple_white\")\nfig.show()",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets-with-plotly-output",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#widgets-with-plotly-output",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Widgets with plotly",
+    "text": "Widgets with plotly\n\n\n\n                        \n                                            \n\n\nFigure 2: An interactive widget in Python using the Plotly library.",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
+    ]
+  },
+  {
+    "objectID": "slides/wk-14-2026-11-30-dashboards-apps.html#lessons-learned",
+    "href": "slides/wk-14-2026-11-30-dashboards-apps.html#lessons-learned",
+    "title": "Widgets, & dashboards, & apps…oh my!",
+    "section": "Lessons learned",
+    "text": "Lessons learned\n\nInteractive apps afford experiments\n\nHow sample size, power, and effect sizes relate",
+    "crumbs": [
+      "Slides",
+      "Wk 14 • Mon Nov 30"
     ]
   }
 ]
