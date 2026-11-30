@@ -11,11 +11,11 @@ project:
 
 website:
   title: "PSYCH 490.007"
-  # announcement:
-  #   content: "No class on Monday, September 21, 2026."
-  #   position: below-navbar
-  #   icon: info-circle
-  #   dismissable: true
+  announcement:
+    content: "Course ratings are now live [here](https://seeq-student-client.k8s.psu.edu/). Help make the course better for future students!"
+    position: below-navbar
+    icon: info-circle
+    dismissable: true
   sidebar:
     collapse-level: 1
     style: "docked"
