@@ -10820,7 +10820,7 @@
     "href": "supplemental/presentation-schedule.html",
     "title": "Presentation schedule",
     "section": "",
-    "text": "Tentative schedule as of 2026-11-30 07:20:55.499126.",
+    "text": "Tentative schedule as of 2026-12-01 16:44:16.004662.",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10908,7 +10908,7 @@
     "href": "supplemental/presentation-schedule.html#day-3-fri-dec-11",
     "title": "Presentation schedule",
     "section": "Day 3: Fri, Dec 11",
-    "text": "Day 3: Fri, Dec 11\n\n\nCode\n# no_pref_remaining &lt;- no_pref_remaining[no_pref_remaining$assigned == FALSE,]\n# \n# thu_01_times &lt;- c(\"09:05\", \"09:20\", \"09:35\", \"09:50\", \"10:05\")\n# \n# n_thu_01_remaining &lt;- length(thu_01_times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_thu_01_remaining]\n# \n# new_thu_01_df &lt;- rbind(thu_01_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_thu_01_df$Time &lt;- thu_01_times[1:dim(new_thu_01_df)[1]]\n# \n# # no_pref$assigned[index_to_assign] &lt;- TRUE\nn_fri_11_df &lt;- dim(fri_11_df)[1]\n\n# new_thu_01_df |&gt;\nfri_11_df  |&gt;\n  dplyr::mutate(Time = times[1:n_fri_11_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 3: Presenters for Friday, December 11, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nGaniya Gupta\nMental health trends over time in India and the US\nResearch project (& write-up)\n\n\n03:55\nElizabeth Mejia\nTransforming Tables with Storytelling with Data\nIn-class talk",
+    "text": "Day 3: Fri, Dec 11\n\n\nCode\n# no_pref_remaining &lt;- no_pref_remaining[no_pref_remaining$assigned == FALSE,]\n# \n# thu_01_times &lt;- c(\"09:05\", \"09:20\", \"09:35\", \"09:50\", \"10:05\")\n# \n# n_thu_01_remaining &lt;- length(thu_01_times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_thu_01_remaining]\n# \n# new_thu_01_df &lt;- rbind(thu_01_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_thu_01_df$Time &lt;- thu_01_times[1:dim(new_thu_01_df)[1]]\n# \n# # no_pref$assigned[index_to_assign] &lt;- TRUE\n\nfri_11_df[3, \"time\"] &lt;- \"04:10\"\nfri_11_df[3, \"Authors\"] &lt;- \"Paul Barone\"\nfri_11_df[3, \"Title\"] &lt;- \"TBA\"\nfri_11_df[3, \"Format\"] &lt;- \"In-class talk\"\n\nn_fri_11_df &lt;- dim(fri_11_df)[1]\n\n# new_thu_01_df |&gt;\nfri_11_df  |&gt;\n  dplyr::mutate(Time = times[1:n_fri_11_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 3: Presenters for Friday, December 11, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nGaniya Gupta\nMental health trends over time in India and the US\nResearch project (& write-up)\n\n\n03:55\nElizabeth Mejia\nTransforming Tables with Storytelling with Data\nIn-class talk\n\n\n04:10\nPaul Barone\nTBA\nIn-class talk",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
