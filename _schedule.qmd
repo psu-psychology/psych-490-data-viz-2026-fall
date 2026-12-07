@@ -379,6 +379,7 @@
 *Final Project Presentations*
 
 - [Schedule](supplemental/presentation-schedule#day-1-mon-dec-07)
+- [Slides](slides/wk-15-2026-12-07-presentations.qmd)
 
 ### Wed, Dec 09 {-}
 

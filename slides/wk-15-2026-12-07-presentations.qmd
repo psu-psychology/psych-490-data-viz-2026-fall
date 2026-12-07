@@ -1,0 +1,18 @@
+---
+title: "Student Presentations I"
+format: revealjs
+---
+
+## Today's topic
+
+- Student presentations
+
+---
+
+![](../include/img/mon-dec-07.png)
+
+## Next time
+
+- More presentations!
+
+{{< include _about_refs.qmd >}}

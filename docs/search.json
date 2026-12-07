@@ -5694,7 +5694,7 @@
     "href": "schedule.html#week-15",
     "title": "Schedule",
     "section": "Week 15",
-    "text": "Week 15\n\nMon, Dec 07\nFinal Project Presentations\n\nSchedule\n\n\n\nWed, Dec 09\nFinal Project Presentations\n\nSchedule\n\n\n\nFri, Dec 11\nFinal Project Presentations\n\nSchedule",
+    "text": "Week 15\n\nMon, Dec 07\nFinal Project Presentations\n\nSchedule\nSlides\n\n\n\nWed, Dec 09\nFinal Project Presentations\n\nSchedule\n\n\n\nFri, Dec 11\nFinal Project Presentations\n\nSchedule",
     "crumbs": [
       "Schedule"
     ]
@@ -11025,5 +11025,33 @@
     "title": "Anatomy of a Quarto document",
     "section": "Resources",
     "text": "Resources\nPut your resources here."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#todays-topic",
+    "href": "slides/wk-15-2026-12-07-presentations.html#todays-topic",
+    "title": "Student Presentations I",
+    "section": "Today’s topic",
+    "text": "Today’s topic\n\nStudent presentations"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#next-time",
+    "href": "slides/wk-15-2026-12-07-presentations.html#next-time",
+    "title": "Student Presentations I",
+    "section": "Next time",
+    "text": "Next time\n\nMore presentations!"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#about",
+    "href": "slides/wk-15-2026-12-07-presentations.html#about",
+    "title": "Student Presentations I",
+    "section": "About",
+    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages at: https://psu-psychology.github.io/psych-490-data-viz-2026-fall"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#references",
+    "href": "slides/wk-15-2026-12-07-presentations.html#references",
+    "title": "Student Presentations I",
+    "section": "References",
+    "text": "References"
   }
 ]
