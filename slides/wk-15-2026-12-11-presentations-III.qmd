@@ -10,13 +10,21 @@ format: revealjs
 ## Today's topics
 
 - Student presentations
-- Some parting remarks
+- Bigger than ourselves
 
 ---
 
-![../supplemental/presentation-schedule.html#day-3-fri-dec-11](../include/img/fri-dec-11.png){fig-align="center"}
+![](../include/img/fri-dec-11.png){fig-align="center"}
 
-# Some parting remarks
+# Bigger than ourselves
+
+---
+
+![Our World in Data. <https://substack.com/@ourworldindata/note/c-407438359>](https://substackcdn.com/image/fetch/$s_!QX8d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd06624fd-9e10-49e6-b5eb-c3afe8f72342_1350x1350.png){#fig-owid-literacy width="45%"}
+
+---
+
+<iframe src="https://ourworldindata.org/grapher/literate-and-illiterate-world-population?tab=chart" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
 
 ## Opinion vs. fact
 
@@ -29,13 +37,16 @@ format: revealjs
 :::
 ::::
 
-
 ## Data can be factual but...
 
-- Measures are
-  - Reflections...
-  - Selections & deflections, too
+::: {.incremental}
+- Measures, like all forms of communication, are
+  - Reflections of reality
+  - Selections & deflections of reality, too [@Burke1968-ye]
 - Can be fabricated
+- [Trust, but verify](https://en.wikipedia.org/wiki/Trust,_but_verify)
+
+:::
 
 ## Keep your skepticism sharp!
 
@@ -50,18 +61,22 @@ format: revealjs
 :::
 ::::
 
-## Show your work
+## Going forward
 
 - Challenge yourself
-- Create things
+- Make things
 - Document your journey
+  - Show your work
   - Cite your sources
-- Be kind to your future (forgetful) self
-
-## Good luck!
-
-- Do good work
-- Find ways to serve your community
 - Keep in touch
+
+---
+
+::: {#fig-mccutcheon-bigger-than-yourself}
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GwTvIlXnKxo?si=SBz7hFD4klSLFr7h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+@McCutcheon-Topic2019-id
+:::
+
 
 {{< include _about_refs.qmd >}}
