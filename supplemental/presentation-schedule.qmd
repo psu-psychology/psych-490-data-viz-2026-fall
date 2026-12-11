@@ -189,11 +189,6 @@ wed_09_df |>
 # 
 # # no_pref$assigned[index_to_assign] <- TRUE
 
-fri_11_df[3, "time"] <- "04:10"
-fri_11_df[3, "Authors"] <- "Paul Barone"
-fri_11_df[3, "Title"] <- "TBA"
-fri_11_df[3, "Format"] <- "In-class talk"
-
 n_fri_11_df <- dim(fri_11_df)[1]
 
 # new_thu_01_df |>

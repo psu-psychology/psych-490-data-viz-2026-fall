@@ -392,6 +392,7 @@
 *Final Project Presentations*
 
 - [Schedule](supplemental/presentation-schedule#day-3-fri-dec-11)
+- [Slides](slides/wk-15-2026-12-11-presentations-III.qmd)
 
 ## Finals Week {- #finals-week}
 

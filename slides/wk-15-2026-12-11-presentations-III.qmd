@@ -1,0 +1,67 @@
+---
+title: "Student Presentations III"
+format: revealjs
+---
+
+## Announcements
+
+- Final project submissions due next Wednesday, December 16, 2026.
+
+## Today's topics
+
+- Student presentations
+- Some parting remarks
+
+---
+
+![../supplemental/presentation-schedule.html#day-3-fri-dec-11](../include/img/fri-dec-11.png){fig-align="center"}
+
+# Some parting remarks
+
+## Opinion vs. fact
+
+:::: {.columns}
+::: {.column width=50%}
+![Daniel Patrick Moynihan. Wikipedia](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Patrick_Moynihan_1998_%28cropped%29.jpg/500px-Patrick_Moynihan_1998_%28cropped%29.jpg){width="65%"}
+:::
+::: {.column width=50%}
+>You are entitled to your own opinion, but you are not entitled to your own facts.
+:::
+::::
+
+
+## Data can be factual but...
+
+- Measures are
+  - Reflections...
+  - Selections & deflections, too
+- Can be fabricated
+
+## Keep your skepticism sharp!
+
+:::: {.columns}
+::: {.column width=50%}
+![Richard Feynmann. Wikipedia](https://upload.wikimedia.org/wikipedia/en/4/42/Richard_Feynman_Nobel.jpg){width="65%"}
+:::
+::: {.column width=50%}
+>The first principle is that you must not fool yourself--and you are the easiest person to fool. So you have to be very careful about that. After you’ve not fooled yourself, it’s easy not to fool other scientists.
+
+@Feynman1974-ld
+:::
+::::
+
+## Show your work
+
+- Challenge yourself
+- Create things
+- Document your journey
+  - Cite your sources
+- Be kind to your future (forgetful) self
+
+## Good luck!
+
+- Do good work
+- Find ways to serve your community
+- Keep in touch
+
+{{< include _about_refs.qmd >}}

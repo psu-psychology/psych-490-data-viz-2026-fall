@@ -5694,7 +5694,7 @@
     "href": "schedule.html#week-15",
     "title": "Schedule",
     "section": "Week 15",
-    "text": "Week 15\n\nMon, Dec 07\nFinal Project Presentations\n\nSchedule\nSlides\n\n\n\nWed, Dec 09\nFinal Project Presentations\n\nSchedule\n\n\n\nFri, Dec 11\nFinal Project Presentations\n\nSchedule",
+    "text": "Week 15\n\nMon, Dec 07\nFinal Project Presentations\n\nSchedule\nSlides\n\n\n\nWed, Dec 09\nFinal Project Presentations\n\nSchedule\n\n\n\nFri, Dec 11\nFinal Project Presentations\n\nSchedule\nSlides",
     "crumbs": [
       "Schedule"
     ]
@@ -10820,7 +10820,7 @@
     "href": "supplemental/presentation-schedule.html",
     "title": "Presentation schedule",
     "section": "",
-    "text": "Tentative schedule as of 2026-12-01 16:44:16.004662.",
+    "text": "Tentative schedule as of 2026-12-11 12:07:06.118322.",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -10908,7 +10908,7 @@
     "href": "supplemental/presentation-schedule.html#day-3-fri-dec-11",
     "title": "Presentation schedule",
     "section": "Day 3: Fri, Dec 11",
-    "text": "Day 3: Fri, Dec 11\n\n\nCode\n# no_pref_remaining &lt;- no_pref_remaining[no_pref_remaining$assigned == FALSE,]\n# \n# thu_01_times &lt;- c(\"09:05\", \"09:20\", \"09:35\", \"09:50\", \"10:05\")\n# \n# n_thu_01_remaining &lt;- length(thu_01_times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_thu_01_remaining]\n# \n# new_thu_01_df &lt;- rbind(thu_01_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_thu_01_df$Time &lt;- thu_01_times[1:dim(new_thu_01_df)[1]]\n# \n# # no_pref$assigned[index_to_assign] &lt;- TRUE\n\nfri_11_df[3, \"time\"] &lt;- \"04:10\"\nfri_11_df[3, \"Authors\"] &lt;- \"Paul Barone\"\nfri_11_df[3, \"Title\"] &lt;- \"TBA\"\nfri_11_df[3, \"Format\"] &lt;- \"In-class talk\"\n\nn_fri_11_df &lt;- dim(fri_11_df)[1]\n\n# new_thu_01_df |&gt;\nfri_11_df  |&gt;\n  dplyr::mutate(Time = times[1:n_fri_11_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 3: Presenters for Friday, December 11, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nGaniya Gupta\nMental health trends over time in India and the US\nResearch project (& write-up)\n\n\n03:55\nElizabeth Mejia\nTransforming Tables with Storytelling with Data\nIn-class talk\n\n\n04:10\nPaul Barone\nTBA\nIn-class talk",
+    "text": "Day 3: Fri, Dec 11\n\n\nCode\n# no_pref_remaining &lt;- no_pref_remaining[no_pref_remaining$assigned == FALSE,]\n# \n# thu_01_times &lt;- c(\"09:05\", \"09:20\", \"09:35\", \"09:50\", \"10:05\")\n# \n# n_thu_01_remaining &lt;- length(thu_01_times) - n_wed_09_df\n# \n# index_to_assign &lt;- c(1:length(no_pref_remaining))[1:n_thu_01_remaining]\n# \n# new_thu_01_df &lt;- rbind(thu_01_df, \n#                        no_pref_remaining[index_to_assign,])\n# new_thu_01_df$Time &lt;- thu_01_times[1:dim(new_thu_01_df)[1]]\n# \n# # no_pref$assigned[index_to_assign] &lt;- TRUE\n\nn_fri_11_df &lt;- dim(fri_11_df)[1]\n\n# new_thu_01_df |&gt;\nfri_11_df  |&gt;\n  dplyr::mutate(Time = times[1:n_fri_11_df]) |&gt;\n  dplyr::filter(!is.na(Authors)) |&gt;\n  dplyr::arrange(Time) |&gt;\n  dplyr::select(Time, Authors, Title, Format) |&gt;\n  kableExtra::kable(format = 'html') |&gt;\n  kableExtra::kable_classic()\n\n\n\n\nTable 3: Presenters for Friday, December 11, 2026\n\n\n\n\n\n\nTime\nAuthors\nTitle\nFormat\n\n\n\n\n03:40\nGaniya Gupta\nMental health trends over time in India and the US\nResearch project (& write-up)\n\n\n03:55\nElizabeth Mejia\nTransforming Tables with Storytelling with Data\nIn-class talk",
     "crumbs": [
       "Supplemental",
       "Final project presentations"
@@ -11043,15 +11043,127 @@
   {
     "objectID": "slides/wk-15-2026-12-07-presentations.html#about",
     "href": "slides/wk-15-2026-12-07-presentations.html#about",
-    "title": "Student Presentations I",
+    "title": "Student Presentations III",
     "section": "About",
     "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages at: https://psu-psychology.github.io/psych-490-data-viz-2026-fall"
   },
   {
     "objectID": "slides/wk-15-2026-12-07-presentations.html#references",
     "href": "slides/wk-15-2026-12-07-presentations.html#references",
-    "title": "Student Presentations I",
+    "title": "Student Presentations III",
     "section": "References",
-    "text": "References"
+    "text": "References\n\n\n\n\nFeynman, R P. 1974. Cargo Cult Science. https://calteches.library.caltech.edu/51/2/CargoCult.htm."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#announcements",
+    "href": "slides/wk-15-2026-12-07-presentations.html#announcements",
+    "title": "Student Presentations III",
+    "section": "Announcements",
+    "text": "Announcements\n\nFinal project submissions due next Wednesday, December 16, 2026."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#todays-topics",
+    "href": "slides/wk-15-2026-12-07-presentations.html#todays-topics",
+    "title": "Student Presentations III",
+    "section": "Today’s topics",
+    "text": "Today’s topics\n\nStudent presentations\nSome parting remarks"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#opinion-vs.-fact",
+    "href": "slides/wk-15-2026-12-07-presentations.html#opinion-vs.-fact",
+    "title": "Student Presentations III",
+    "section": "Opinion vs. fact",
+    "text": "Opinion vs. fact\n\n\n\n\n\nDaniel Patrick Moynihan. Wikipedia\n\n\n\n\nYou are entitled to your own opinion, but you are not entitled to your own facts."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#keep-your-skepticism-sharp",
+    "href": "slides/wk-15-2026-12-07-presentations.html#keep-your-skepticism-sharp",
+    "title": "Student Presentations III",
+    "section": "Keep your skepticism sharp!",
+    "text": "Keep your skepticism sharp!\n\n\n\n\n\nRichard Feynmann. Wikipedia\n\n\n\n\nThe first principle is that you must not fool yourself–and you are the easiest person to fool. So you have to be very careful about that. After you’ve not fooled yourself, it’s easy not to fool other scientists.\n\nFeynman (1974)"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#show-your-work",
+    "href": "slides/wk-15-2026-12-07-presentations.html#show-your-work",
+    "title": "Student Presentations III",
+    "section": "Show your work",
+    "text": "Show your work\n\nChallenge yourself\nCreate things\nDocument your journey\n\nCite your sources\n\nBe kind to your future (forgetful) self"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#good-luck",
+    "href": "slides/wk-15-2026-12-07-presentations.html#good-luck",
+    "title": "Student Presentations III",
+    "section": "Good luck!",
+    "text": "Good luck!\n\nDo good work\nFind ways to serve your community\nKeep in touch"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-presentations.html#data-can-be-factual-but",
+    "href": "slides/wk-15-2026-12-07-presentations.html#data-can-be-factual-but",
+    "title": "Student Presentations III",
+    "section": "Data can be factual but…",
+    "text": "Data can be factual but…\n\nMeasures are\n\nReflections…\nSelections & deflections, too\n\nCan be fabricated"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#announcements",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#announcements",
+    "title": "Student Presentations III",
+    "section": "Announcements",
+    "text": "Announcements\n\nFinal project submissions due next Wednesday, December 16, 2026."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#todays-topics",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#todays-topics",
+    "title": "Student Presentations III",
+    "section": "Today’s topics",
+    "text": "Today’s topics\n\nStudent presentations\nSome parting remarks"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#opinion-vs.-fact",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#opinion-vs.-fact",
+    "title": "Student Presentations III",
+    "section": "Opinion vs. fact",
+    "text": "Opinion vs. fact\n\n\n\n\n\nDaniel Patrick Moynihan. Wikipedia\n\n\n\n\nYou are entitled to your own opinion, but you are not entitled to your own facts."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#data-can-be-factual-but",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#data-can-be-factual-but",
+    "title": "Student Presentations III",
+    "section": "Data can be factual but…",
+    "text": "Data can be factual but…\n\nMeasures are\n\nReflections…\nSelections & deflections, too\n\nCan be fabricated"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#keep-your-skepticism-sharp",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#keep-your-skepticism-sharp",
+    "title": "Student Presentations III",
+    "section": "Keep your skepticism sharp!",
+    "text": "Keep your skepticism sharp!\n\n\n\n\n\nRichard Feynmann. Wikipedia\n\n\n\n\nThe first principle is that you must not fool yourself–and you are the easiest person to fool. So you have to be very careful about that. After you’ve not fooled yourself, it’s easy not to fool other scientists.\n\nFeynman (1974)"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#show-your-work",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#show-your-work",
+    "title": "Student Presentations III",
+    "section": "Show your work",
+    "text": "Show your work\n\nChallenge yourself\nCreate things\nDocument your journey\n\nCite your sources\n\nBe kind to your future (forgetful) self"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#good-luck",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#good-luck",
+    "title": "Student Presentations III",
+    "section": "Good luck!",
+    "text": "Good luck!\n\nDo good work\nFind ways to serve your community\nKeep in touch"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#about",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#about",
+    "title": "Student Presentations III",
+    "section": "About",
+    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages at: https://psu-psychology.github.io/psych-490-data-viz-2026-fall"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-11-presentations-III.html#references",
+    "href": "slides/wk-15-2026-12-11-presentations-III.html#references",
+    "title": "Student Presentations III",
+    "section": "References",
+    "text": "References\n\n\n\n\nFeynman, R P. 1974. Cargo Cult Science. https://calteches.library.caltech.edu/51/2/CargoCult.htm."
   }
 ]
