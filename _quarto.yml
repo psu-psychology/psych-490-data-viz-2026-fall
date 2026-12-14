@@ -12,7 +12,7 @@ project:
 website:
   title: "PSYCH 490.007"
   announcement:
-    content: "Course ratings are now live [here](https://seeq-student-client.k8s.psu.edu/). Help make the course better for future students!"
+    content: "Final project write-up Canvas dropbox is [here](https://psu.instructure.com/courses/2484925/assignments/18924276)"
     position: below-navbar
     icon: info-circle
     dismissable: true

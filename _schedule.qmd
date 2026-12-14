@@ -398,6 +398,6 @@
 
 ### Wed, Dec 16 {-}
 
-- {{< fa calendar >}} *Due* [Final project](exercises/final-project.qmd) write-up | [{{< fa folder >}} *Canvas dropbox* ]()
+- {{< fa calendar >}} *Due* [Final project](exercises/final-project.qmd) write-up | [{{< fa folder >}} *Canvas dropbox* ](https://psu.instructure.com/courses/2484925/assignments/18924276)
 
 ---
